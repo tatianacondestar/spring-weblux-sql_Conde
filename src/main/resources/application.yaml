@@ -1,6 +1,6 @@
 spring:
   r2dbc:
-    url: r2dbc:postgresql://ep-withered-voice-adq523ya-pooler.c-2.us-east-1.aws.neon.tech/neondb?sslMode=require
+    url: r2dbc:postgresql://ep-withered-voice-adq523ya-pooler.c-2.us-east-1.aws.neon.tech/tatiana_conde_04?sslMode=require
     username: neondb_owner
     password: npg_9elFT5AjZUkx
 
