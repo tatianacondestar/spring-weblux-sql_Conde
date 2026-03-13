@@ -1,0 +1,12 @@
+spring:
+  r2dbc:
+    url: r2dbc:postgresql://ep-withered-voice-adq523ya-pooler.c-2.us-east-1.aws.neon.tech/neondb?sslMode=require
+    username: neondb_owner
+    password: npg_9elFT5AjZUkx
+
+  sql:
+    init:
+      mode: always
+
+server:
+  port: 8080
